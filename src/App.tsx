@@ -3,6 +3,7 @@ import { ArrowLeftRight, Check, Copy, Snowflake } from 'lucide-react';
 import { HefajstosLogo } from './components/HefajstosLogo';
 import { SnowfallOverlay } from './components/SnowfallOverlay';
 import { WorkshopStoriesSection } from './components/WorkshopStoriesSection';
+import { GoogleFormsSection } from './components/GoogleFormsSection';
 import { GREETING_VARIANTS } from './data/greetings';
 
 export default function App() {
@@ -68,6 +69,12 @@ export default function App() {
               className="hover:text-[#F2F2F2] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
             >
               Odbiór Świąt
+            </a>
+            <a
+              href="#formularz"
+              className="hover:text-[#F2F2F2] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+            >
+              Formularz
             </a>
             <a
               href="https://www.hefajstos.eu/produkty.html"
@@ -222,6 +229,7 @@ export default function App() {
         </section>
 
         <WorkshopStoriesSection />
+        <GoogleFormsSection />
       </main>
 
       {/* Quiet Footer */}
